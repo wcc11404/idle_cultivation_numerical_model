@@ -387,10 +387,11 @@
 			"type": 3,
 			"rarity": "tian",
 			"max_stack": 99,
-			"description": "打开后可获得1亿灵石、bug丹、补血丹、聚气丹、所有术法解锁道具、所有突破丹药各10个、初级丹炉、所有丹方",
+			"description": "打开后可获得1亿灵石、9999仙晶、bug丹、补血丹、聚气丹、所有术法解锁道具、所有突破丹药各10个、初级丹炉、所有丹方",
 			"icon": "res://assets/items/starter_pack.png",
 			"content": {
 				"spirit_stone": 100000000,
+				"immortal_crystal": 9999,
 				"bug_pill": 5,
 				"health_pill": 5,
 				"spirit_pill": 5,

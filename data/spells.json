@@ -215,7 +215,7 @@
                     "spirit_cost": 20,
                     "use_count_required": 100,
                     "attribute_bonus": {
-                        "spirit_gain": 1.02
+                        "max_spirit": 1.02
                     },
                     "effect": [
                         {
@@ -228,7 +228,7 @@
                     "spirit_cost": 100,
                     "use_count_required": 500,
                     "attribute_bonus": {
-                        "spirit_gain": 1.04
+                        "max_spirit": 1.04
                     },
                     "effect": [
                         {
@@ -241,7 +241,7 @@
                     "spirit_cost": 500,
                     "use_count_required": 2500,
                     "attribute_bonus": {
-                        "spirit_gain": 1.06
+                        "max_spirit": 1.06
                     },
                     "effect": [
                         {
@@ -254,7 +254,7 @@
                     "spirit_cost": 2500,
                     "use_count_required": 12500,
                     "attribute_bonus": {
-                        "spirit_gain": 1.08
+                        "max_spirit": 1.08
                     },
                     "effect": [
                         {
@@ -267,7 +267,7 @@
                     "spirit_cost": 10000,
                     "use_count_required": 25000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.1
+                        "max_spirit": 1.1
                     },
                     "effect": [
                         {
@@ -280,7 +280,7 @@
                     "spirit_cost": 40000,
                     "use_count_required": 50000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.12
+                        "max_spirit": 1.12
                     },
                     "effect": [
                         {
@@ -293,7 +293,7 @@
                     "spirit_cost": 160000,
                     "use_count_required": 100000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.14
+                        "max_spirit": 1.14
                     },
                     "effect": [
                         {
@@ -306,7 +306,7 @@
                     "spirit_cost": 640000,
                     "use_count_required": 200000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.16
+                        "max_spirit": 1.16
                     },
                     "effect": [
                         {
@@ -319,7 +319,7 @@
                     "spirit_cost": 2560000,
                     "use_count_required": 400000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.18
+                        "max_spirit": 1.18
                     },
                     "effect": [
                         {
@@ -332,7 +332,7 @@
                     "spirit_cost": 10240000,
                     "use_count_required": 800000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.2
+                        "max_spirit": 1.2
                     },
                     "effect": [
                         {
@@ -410,7 +410,7 @@
                     "spirit_cost": 20,
                     "use_count_required": 100,
                     "attribute_bonus": {
-                        "spirit_gain": 1.02
+                        "max_spirit": 1.02
                     },
                     "effect": [
                         {
@@ -423,7 +423,7 @@
                     "spirit_cost": 100,
                     "use_count_required": 500,
                     "attribute_bonus": {
-                        "spirit_gain": 1.04
+                        "max_spirit": 1.04
                     },
                     "effect": [
                         {
@@ -436,7 +436,7 @@
                     "spirit_cost": 500,
                     "use_count_required": 2500,
                     "attribute_bonus": {
-                        "spirit_gain": 1.06
+                        "max_spirit": 1.06
                     },
                     "effect": [
                         {
@@ -449,7 +449,7 @@
                     "spirit_cost": 2500,
                     "use_count_required": 12500,
                     "attribute_bonus": {
-                        "spirit_gain": 1.08
+                        "max_spirit": 1.08
                     },
                     "effect": [
                         {
@@ -462,7 +462,7 @@
                     "spirit_cost": 10000,
                     "use_count_required": 25000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.1
+                        "max_spirit": 1.1
                     },
                     "effect": [
                         {
@@ -475,7 +475,7 @@
                     "spirit_cost": 40000,
                     "use_count_required": 50000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.12
+                        "max_spirit": 1.12
                     },
                     "effect": [
                         {
@@ -488,7 +488,7 @@
                     "spirit_cost": 160000,
                     "use_count_required": 100000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.14
+                        "max_spirit": 1.14
                     },
                     "effect": [
                         {
@@ -501,7 +501,7 @@
                     "spirit_cost": 640000,
                     "use_count_required": 200000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.16
+                        "max_spirit": 1.16
                     },
                     "effect": [
                         {
@@ -514,7 +514,7 @@
                     "spirit_cost": 2560000,
                     "use_count_required": 400000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.18
+                        "max_spirit": 1.18
                     },
                     "effect": [
                         {
@@ -527,7 +527,7 @@
                     "spirit_cost": 10240000,
                     "use_count_required": 800000,
                     "attribute_bonus": {
-                        "spirit_gain": 1.2
+                        "max_spirit": 1.2
                     },
                     "effect": [
                         {
@@ -3802,7 +3802,7 @@
                             "effect_type": "undispellable_buff",
                             "buff_type": "health",
                             "buff_value": 0,
-                            "buff_percent": 0.1
+                            "buff_percent": 0.15
                         }
                     ]
                 },
@@ -3817,7 +3817,7 @@
                             "effect_type": "undispellable_buff",
                             "buff_type": "health",
                             "buff_value": 0,
-                            "buff_percent": 0.11
+                            "buff_percent": 0.16
                         }
                     ]
                 },
@@ -3832,7 +3832,7 @@
                             "effect_type": "undispellable_buff",
                             "buff_type": "health",
                             "buff_value": 0,
-                            "buff_percent": 0.12
+                            "buff_percent": 0.17
                         }
                     ]
                 },
@@ -3847,7 +3847,7 @@
                             "effect_type": "undispellable_buff",
                             "buff_type": "health",
                             "buff_value": 0,
-                            "buff_percent": 0.13
+                            "buff_percent": 0.18
                         }
                     ]
                 },
@@ -3862,7 +3862,7 @@
                             "effect_type": "undispellable_buff",
                             "buff_type": "health",
                             "buff_value": 0,
-                            "buff_percent": 0.14
+                            "buff_percent": 0.19
                         }
                     ]
                 },
@@ -3877,7 +3877,7 @@
                             "effect_type": "undispellable_buff",
                             "buff_type": "health",
                             "buff_value": 0,
-                            "buff_percent": 0.15
+                            "buff_percent": 0.2
                         }
                     ]
                 },
@@ -3892,7 +3892,7 @@
                             "effect_type": "undispellable_buff",
                             "buff_type": "health",
                             "buff_value": 0,
-                            "buff_percent": 0.16
+                            "buff_percent": 0.21
                         }
                     ]
                 },
@@ -3907,7 +3907,7 @@
                             "effect_type": "undispellable_buff",
                             "buff_type": "health",
                             "buff_value": 0,
-                            "buff_percent": 0.17
+                            "buff_percent": 0.22
                         }
                     ]
                 },
@@ -3922,7 +3922,7 @@
                             "effect_type": "undispellable_buff",
                             "buff_type": "health",
                             "buff_value": 0,
-                            "buff_percent": 0.18
+                            "buff_percent": 0.23
                         }
                     ]
                 },
@@ -3937,7 +3937,7 @@
                             "effect_type": "undispellable_buff",
                             "buff_type": "health",
                             "buff_value": 0,
-                            "buff_percent": 0.19
+                            "buff_percent": 0.24
                         }
                     ]
                 }
